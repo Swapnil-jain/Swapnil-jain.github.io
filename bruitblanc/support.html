@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark light">
+<title>Ouatine : Assistance</title>
+<style>
+/* Shared style for every app's legal pages. build.py inlines this file into each page,
+   then appends the app's own colour tokens (the "theme" block of its JSON), so an app
+   overrides colours only, never layout. Dark is the default; light follows the system. */
+:root {
+  --bg: #0b0d12; --surface: #151922; --text: #e8ebf2; --muted: #a3aab8;
+  --accent: #8ab4ff; --link: #8fd3ff; --border: rgba(255,255,255,0.08);
+  --warn-bg: #3a2a00; --warn-text: #ffe08a;
+}
+@media (prefers-color-scheme: light) {
+  :root { --bg: #f7f8fb; --surface: #ffffff; --text: #141a2a; --muted: #4b5568;
+    --accent: #2b5fd9; --link: #1b5fa8; --border: rgba(0,0,0,0.10);
+    --warn-bg: #fff4cc; --warn-text: #5c4400; }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--text);
+  font: 17px/1.6 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+main { max-width: 720px; margin: 0 auto; padding: 32px 16px 64px; }
+header { border-bottom: 1px solid var(--border); padding-bottom: 16px; margin-bottom: 24px; }
+.app { color: var(--accent); font-weight: 600; font-size: 15px; letter-spacing: 0.02em; margin: 0 0 4px; }
+h1 { font-size: 30px; line-height: 1.2; margin: 0 0 8px; }
+h2 { font-size: 21px; margin: 32px 0 8px; }
+h3 { font-size: 17px; margin: 20px 0 4px; }
+p, li { color: var(--text); overflow-wrap: anywhere; }
+.muted { color: var(--muted); font-size: 15px; }
+a { color: var(--link); }
+ul { padding-left: 22px; }
+li { margin: 4px 0; }
+.card { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 16px 18px; margin: 16px 0; }
+.draft { background: var(--warn-bg); color: var(--warn-text); border-radius: 12px; padding: 12px 16px; margin: 0 0 24px; font-size: 15px; }
+.draft p { color: var(--warn-text); margin: 0; }
+table { width: 100%; border-collapse: collapse; font-size: 15px; }
+th, td { text-align: left; vertical-align: top; padding: 8px 6px; border-bottom: 1px solid var(--border); }
+th { color: var(--muted); font-weight: 600; }
+.table-wrap { overflow-x: auto; }
+nav { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--border); font-size: 15px; }
+nav a { margin-right: 16px; }
+/* bruitblanc theme */
+:root { --bg: #141a2e; --surface: #1d2540; --text: #f1ece2; --muted: #b3b0c2; --accent: #e8b76a; --link: #e8b76a; }
+@media (prefers-color-scheme: light) { :root { --bg: #f4efe6; --surface: #fffbf4; --text: #1b2135; --muted: #5a5c68; --accent: #8a5a12; --link: #8a5a12; } }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <p class="app">Ouatine : Bruit Blanc Bébé</p>
+  <h1>Assistance</h1>
+  <p class="muted">Mis à jour le 2 janvier 2027</p>
+</header>
+
+<div class="card">
+  <p><strong>E-mail :</strong> <a href="mailto:business@firstimpresslabs.com?subject=Assistance%20Ouatine">business@firstimpresslabs.com</a></p>
+</div>
+
+<h2>Foire aux questions</h2>
+
+<h3>L'app marche-t-elle sans internet et avec l'écran verrouillé ?</h3>
+<p>Oui. Les sons sont créés sur votre appareil, sans connexion. Le son continue quand l'écran est verrouillé et s'arrête tout seul à la fin du minuteur, en baissant doucement pendant 30 secondes.</p>
+
+<h3>Comment arrêter le son depuis l'écran verrouillé ?</h3>
+<p>Touchez le bouton « Arrêter » sur la carte de l'app, sur l'écran verrouillé.</p>
+
+<h3>J'ai réinstallé l'app ou j'ai un nouvel appareil. Comment retrouver Ouatine Pro ?</h3>
+<p>Connectez-vous avec le même compte Apple et touchez « Restaurer les achats » dans l'app, dans Réglages.</p>
+
+<h3>Comment annuler mon abonnement ?</h3>
+<p>Ouvrez l'app Réglages, touchez votre nom, puis Abonnements, puis Ouatine : Bruit Blanc Bébé, et touchez Annuler l'abonnement. Annulez au moins 24 heures avant la fin de la période pour éviter le prélèvement suivant. Vous gardez Ouatine Pro jusqu'à la fin de la période payée. Supprimer l'app n'annule pas l'abonnement.</p>
+
+<h3>Comment obtenir un remboursement ?</h3>
+<p>Apple gère tous les paiements et les remboursements : <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
+
+<nav><a href="privacy.html">Politique de confidentialité</a><a href="terms.html">Conditions d'utilisation</a></nav>
+</main>
+</body>
+</html>

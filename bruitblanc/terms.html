@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark light">
+<title>Ouatine : Conditions d'utilisation</title>
+<style>
+/* Shared style for every app's legal pages. build.py inlines this file into each page,
+   then appends the app's own colour tokens (the "theme" block of its JSON), so an app
+   overrides colours only, never layout. Dark is the default; light follows the system. */
+:root {
+  --bg: #0b0d12; --surface: #151922; --text: #e8ebf2; --muted: #a3aab8;
+  --accent: #8ab4ff; --link: #8fd3ff; --border: rgba(255,255,255,0.08);
+  --warn-bg: #3a2a00; --warn-text: #ffe08a;
+}
+@media (prefers-color-scheme: light) {
+  :root { --bg: #f7f8fb; --surface: #ffffff; --text: #141a2a; --muted: #4b5568;
+    --accent: #2b5fd9; --link: #1b5fa8; --border: rgba(0,0,0,0.10);
+    --warn-bg: #fff4cc; --warn-text: #5c4400; }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--text);
+  font: 17px/1.6 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+main { max-width: 720px; margin: 0 auto; padding: 32px 16px 64px; }
+header { border-bottom: 1px solid var(--border); padding-bottom: 16px; margin-bottom: 24px; }
+.app { color: var(--accent); font-weight: 600; font-size: 15px; letter-spacing: 0.02em; margin: 0 0 4px; }
+h1 { font-size: 30px; line-height: 1.2; margin: 0 0 8px; }
+h2 { font-size: 21px; margin: 32px 0 8px; }
+h3 { font-size: 17px; margin: 20px 0 4px; }
+p, li { color: var(--text); overflow-wrap: anywhere; }
+.muted { color: var(--muted); font-size: 15px; }
+a { color: var(--link); }
+ul { padding-left: 22px; }
+li { margin: 4px 0; }
+.card { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 16px 18px; margin: 16px 0; }
+.draft { background: var(--warn-bg); color: var(--warn-text); border-radius: 12px; padding: 12px 16px; margin: 0 0 24px; font-size: 15px; }
+.draft p { color: var(--warn-text); margin: 0; }
+table { width: 100%; border-collapse: collapse; font-size: 15px; }
+th, td { text-align: left; vertical-align: top; padding: 8px 6px; border-bottom: 1px solid var(--border); }
+th { color: var(--muted); font-weight: 600; }
+.table-wrap { overflow-x: auto; }
+nav { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--border); font-size: 15px; }
+nav a { margin-right: 16px; }
+/* bruitblanc theme */
+:root { --bg: #141a2e; --surface: #1d2540; --text: #f1ece2; --muted: #b3b0c2; --accent: #e8b76a; --link: #e8b76a; }
+@media (prefers-color-scheme: light) { :root { --bg: #f4efe6; --surface: #fffbf4; --text: #1b2135; --muted: #5a5c68; --accent: #8a5a12; --link: #8a5a12; } }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <p class="app">Ouatine : Bruit Blanc Bébé</p>
+  <h1>Conditions d'utilisation</h1>
+  <p class="muted">En vigueur depuis le 2 janvier 2027</p>
+</header>
+
+<h2>1. L'accord</h2>
+<p>Ouatine : Bruit Blanc Bébé (« l'app ») vous est concédée sous licence selon le contrat de licence utilisateur final standard d'Apple pour les apps sous licence (<a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">CLUF standard d'Apple</a>). Les présentes conditions le complètent. En cas de contradiction, le CLUF standard d'Apple prévaut. L'app est éditée par Swapnil Jain (« nous »).</p>
+
+<h2>2. Pas un dispositif médical</h2>
+<div class="card">
+  <p>L'app diffuse des sons pour aider au calme et au sommeil. Ce n'est pas un dispositif médical et elle ne donne aucun conseil médical.</p>
+<p>Posez le téléphone à distance du lit de bébé et gardez le volume bas.</p>
+</div>
+
+<h2>3. Ouatine Pro</h2>
+<p>L'app est gratuite avec 3 sons et des minuteurs de 30 min et 1 h. Ouatine Pro débloque le reste :</p>
+<ul>
+  <li><strong>Ouatine Pro hebdomadaire</strong> : abonnement à renouvellement automatique. Les 8 sons, des minuteurs plus longs (2 h, 3 h, toute la nuit) et le widget de l'écran d'accueil.</li>
+  <li><strong>Ouatine Pro annuel</strong> : abonnement à renouvellement automatique. Les 8 sons, des minuteurs plus longs (2 h, 3 h, toute la nuit) et le widget de l'écran d'accueil.</li>
+  <li><strong>Ouatine Pro à vie</strong> : achat unique qui ne se renouvelle pas. La même chose que les abonnements, payée une seule fois.</li>
+</ul>
+<p>Le prix, dans votre devise, s'affiche dans l'app avant l'achat.</p>
+<ul>
+  <li>Le paiement est débité de votre compte Apple quand vous confirmez l'achat.</li>
+  <li>L'abonnement se renouvelle automatiquement pour la même durée et au même prix, sauf si vous désactivez le renouvellement automatique au moins 24 heures avant la fin de la période en cours. Le renouvellement est débité dans les 24 heures qui précèdent la fin de la période en cours.</li>
+  <li>Vous pouvez le gérer ou l'annuler dans Réglages : touchez votre nom, puis Abonnements. L'annulation arrête le renouvellement suivant, et vous gardez Ouatine Pro jusqu'à la fin de la période payée.</li>
+  <li>Supprimer l'app n'annule pas l'abonnement.</li>
+  <li>Apple gère les remboursements selon ses propres conditions : <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</li>
+  <li>Utilisez « Restaurer les achats » dans l'app pour retrouver Ouatine Pro sur un appareil neuf ou réinitialisé avec le même compte Apple.</li>
+</ul>
+
+<h2>4. Utilisation acceptable</h2>
+<p>Utilisez l'app uniquement à des fins légales.</p>
+
+<h2>5. Modifications et disponibilité</h2>
+<p>Nous pouvons modifier, ajouter ou retirer des fonctions, et mettre à jour ces conditions. Dans ce cas, nous changerons la date d'entrée en vigueur indiquée plus haut. Si vous continuez à utiliser l'app après un changement, les nouvelles conditions s'appliquent.</p>
+
+<h2>6. Responsabilité</h2>
+<p>Nous faisons en sorte que l'app fonctionne bien et reste disponible, mais nous ne garantissons pas qu'elle soit sans erreur ni toujours disponible. Dans la mesure permise par la loi, l'app est fournie « en l'état » et nous ne sommes pas responsables des pertes ou dommages liés au fait de vous fier à l'app, à un son ou à un minuteur, comme le prévoit aussi le CLUF standard d'Apple. Rien dans ces conditions ne limite les droits que la loi vous accorde en tant que consommateur.</p>
+
+<h2>7. Droit applicable</h2>
+<p>Ces conditions sont régies par le droit indien.</p>
+
+<h2>8. Nous contacter</h2>
+<p><a href="mailto:business@firstimpresslabs.com">business@firstimpresslabs.com</a></p>
+
+<nav><a href="support.html">Assistance</a><a href="privacy.html">Politique de confidentialité</a></nav>
+</main>
+</body>
+</html>
